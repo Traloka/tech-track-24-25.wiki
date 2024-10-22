@@ -23,3 +23,17 @@ Bron:
 https://blog.hubspot.com/website/what-is-an-svg-file 
 
 
+
+Zoeken naar een API en data set. 
+
+Ik heb gekozen voor ruimte missies/raket lanceringen, waarom? Nieuw leven brengen in een oude interesse van mij, namelijk ruimtevaart. 
+
+Mijn onderzoeksvraag(en):
+
+Welke raket(en) heeft de meeste succesvolle missies? 
+
+Een slagings percentage van missies of soorten missies.
+
+Slaging percentage over de jaren heen? Is het verbeterd naarmate de technologie verbeterd?
+
+Ik moet nog even kijken wat ik kies.
