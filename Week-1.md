@@ -1,3 +1,5 @@
+# Dit is mijn wiki voor de information design Tech Track.
+
 Maak de zin af:
 
 Technology is a human artifact. It was designed to solve a problem. There is a design rationale for technology...
