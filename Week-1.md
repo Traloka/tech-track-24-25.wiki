@@ -21,3 +21,5 @@ SVG "Scalable Vector Graphic" is een grafisch bestandstype dat kan worden gebrui
 Bron: 
 
 https://blog.hubspot.com/website/what-is-an-svg-file 
+
+
