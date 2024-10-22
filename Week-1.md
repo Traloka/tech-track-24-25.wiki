@@ -1,4 +1,4 @@
-# Dit is mijn wiki voor de information design Tech Track.
+## Dit is mijn wiki voor de information design Tech Track.
 
 ## Maak de zin af:
 
