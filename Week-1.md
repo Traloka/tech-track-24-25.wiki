@@ -1,6 +1,6 @@
 # Dit is mijn wiki voor de information design Tech Track.
 
-Maak de zin af:
+## Maak de zin af:
 
 Technology is a human artifact. It was designed to solve a problem. There is a design rationale for technology...
  
@@ -16,7 +16,7 @@ https://study.com/learn/lesson/invention-technology-purpose-history.html#:~:text
 
 
 
-Welk probleem was opgelost met een SVG?
+## Welk probleem was opgelost met een SVG?
 
 SVG "Scalable Vector Graphic" is een grafisch bestandstype dat kan worden gebruikt voor weergaven van tweedimensionale afbeeldingen. SVG-bestanden coderen afbeeldingen als vectoren, hierdoor zijn ze resolutie-onafhankelijk. In tegenstelling tot PNGs, JPEGs, SVGs, GIFs, PDFs, TIFF, enz, die uit een rooster zijn opgbouwt. Betekent dit dat je het formaat ervan kunt wijzigen zonder kwaliteitsverlies, en past daarom ook op elk formaat scherm. Kan in de code ook nog aanpassen
 
@@ -26,7 +26,7 @@ https://blog.hubspot.com/website/what-is-an-svg-file
 
 
 
-Zoeken naar een API en data set. 
+## Zoeken naar een API en data set. 
 
 Ik heb gekozen voor ruimte missies/raket lanceringen, waarom? Nieuw leven brengen in een oude interesse van mij, namelijk ruimtevaart. 
 
