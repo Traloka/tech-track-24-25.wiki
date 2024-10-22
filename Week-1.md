@@ -1,4 +1,4 @@
-## Dit is mijn wiki voor de information design Tech Track.
+# Wiki voor de information design Tech Track.
 
 ## Maak de zin af:
 
@@ -23,7 +23,6 @@ SVG "Scalable Vector Graphic" is een grafisch bestandstype dat kan worden gebrui
 Bron: 
 
 https://blog.hubspot.com/website/what-is-an-svg-file 
-
 
 
 ## Zoeken naar een API en data set. 
