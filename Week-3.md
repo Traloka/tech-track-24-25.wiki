@@ -1,4 +1,4 @@
-## Ik heb een paar nieuwe ideeën bedacht voor visulisaties.
+## Nieuwe ideeën bedacht voor visullisaties.
 
 Tijdlijn van lanceringen: een chronologische lijngrafiek of tijdlijn met lanceringsdata, met markeringen voor succesvolle en mislukte lanceringen. Elke markering kan details bevatten zoals de lanceringsnaam en een miniatuurafbeelding.
 
