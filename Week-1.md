@@ -1,4 +1,4 @@
-# Wiki van Tech Track information design.
+# Wiki Tech Track information design.
 
 ## Maak de zin af:
 
