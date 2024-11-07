@@ -8,4 +8,8 @@ Lanceervoertuigen en hun succespercentages: Een staaf- of gestapeld kolomdiagram
 
 Interactieve kaart van lanceringslocaties: als de dataset lanceringslocaties bevat, kan een kaart weergeven waar deze lanceringen wereldwijd hebben plaatsgevonden, met markeringen voor elke locatie.
 
-Lanceringsfrequentie in de loop van de tijd: een lijngrafiek die het aantal lanceringen over specifieke intervallen weergeeft, zoals per jaar of decennium, waarmee trends in de lanceringsfrequentie kunnen worden weergegeven.
+Lancering frequentie in de loop van de tijd: een lijngrafiek die het aantal lanceringen over specifieke intervallen weergeeft, zoals per jaar of decennium, waarmee trends in de lancering frequentie kunnen worden weergegeven.
+
+## Verder in de week
+Ik loop helemaal vast de API die ik heb van: https://ll.thespacedevs.com/2.3.0/launches/?ordering=-last_updated 
+Het is zoveel code dat het helemaal on overzichtelijk wordt en ik weet gewoon niet hoe ik ermee moet werken. Ik ben nu bezig met het zoeken naar iets anders wellicht een ander onderwerp.
