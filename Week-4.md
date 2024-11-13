@@ -5,4 +5,4 @@ Wat heb ik nodig en hoe ga ik dit aanpakken:
 3. Locaties met coördinaten waar de lanceringen plaatsvinden;
 4. Punten zetten op de kaart waar deze locaties zijn. 
 
-Als je op 1 van deze punten (locaties) klikt zul je informatie zien over deze lanceerplaats van de raket die hier gelanceerd zal worden, wellicht zelfs in realtime aftellen. Al zou dat wel erg moeilijk worden aangezien deze api wordt echt dagelijks bijgewerkt en wordt altijd afgeteld.
+Als je op 1 van deze punten (locaties) klikt zul je informatie zien over deze lanceerplaats van de raket die hier gelanceerd zal worden, wellicht zelfs in realtime aftellen. Al zou dat wel erg moeilijk worden aangezien deze api wordt echt dagelijks bijgewerkt en wordt altijd afgeteld. Oftewel ik zou constant de API in mijn eigen code file moeten bijwerken zodat de lanceringen klopen.
