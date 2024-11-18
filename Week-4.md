@@ -12,6 +12,6 @@ Voor de kaart gebruik ik de een: geoMercator() https://observablehq.com/@d3/web-
 
 En als GeJson: https://geojson-maps.kyd.au/ voor de locaties en coördinaten. 
 
-
+Na het zoeken hoe ik een popup kan maken kwam ik er heel snel al achter dat ik hiervoor een tooltip voor kan gebruiken, om een popup te creëren bij een hover.
 
 
