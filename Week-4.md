@@ -8,6 +8,10 @@ Wat heb ik nodig en hoe ga ik dit aanpakken:
 
 Als je op 1 van deze punten (locaties) klikt zul je informatie zien over deze lanceerplaats van de raket die hier gelanceerd zal worden, wellicht zelfs in realtime aftellen. Al zou dat wel erg moeilijk worden aangezien deze api wordt echt dagelijks bijgewerkt en wordt altijd afgeteld. Oftewel ik zou constant de API in mijn eigen code file moeten bijwerken zodat de lanceringen kloppen.
 
-Voor de GeoJson gebruik ik de een: geoMercator() https://observablehq.com/@d3/web-mercator-tiles hiermee laat ik een wereld kaart zien. Wegens de vreemd uitziende vooral verticale weergaven ben ik voor een: geoEquirectangular() gegaan. 
+Voor de kaart gebruik ik de een: geoMercator() https://observablehq.com/@d3/web-mercator-tiles hiermee laat ik een wereld kaart zien. Wegens de vreemd uitziende vooral verticale weergaven ben ik voor een: geoEquirectangular() gegaan. 
+
+En als GeJson: https://geojson-maps.kyd.au/ voor de locaties en coördinaten. 
+
+
 
 
