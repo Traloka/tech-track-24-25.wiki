@@ -17,4 +17,11 @@ Doordat mijn API zeer up to date is veranderd de kaart elke dag. Wat echt top is
   return { x, y };
 }
 
-Waarom dit niet werkte daar ben ik niet achter gekomen, wat ik wel heb gevonden is een oplossing om dit wel te doen. 
+Waarom dit niet werkte daar ben ik niet achter gekomen, wat ik wel heb gevonden is een oplossing om dit wel te doen.
+Door tooltipElement.getBoundingClientRect() te gebruiken. Stuurt terug, een object met informatie over de afmetingen van het element en de positie ten opzichte van het venster. 
+Dit zorgt ervoor dat de grootte van de tooltip dynamisch en nauwkeurig wordt berekend, zelfs als de inhoud erin verandert 
+(bijvoorbeeld langere tekst).
+Gebruikte video: https://www.youtube.com/watch?v=MjDOZmfsKvs&ab_channel=AndreasWik 
+
+In de tooltip zelf laat ik de volgende data zien: naam van raket, status, bedrijf, locatie en lanceerdatum. 
+De weergeven datum in de API is in een "ISO 8601" formaat dat begint met het jaar, gevolgd door de maand, de dag, het uur, de minuten, seconden en milliseconden. Hiermee kan ik heel precies aangeven wanneer wat gebeurt.
