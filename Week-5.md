@@ -25,3 +25,6 @@ Gebruikte video: https://www.youtube.com/watch?v=MjDOZmfsKvs&ab_channel=AndreasW
 
 In de tooltip zelf laat ik de volgende data zien: naam van raket, status, bedrijf, locatie en lanceerdatum. 
 De weergeven datum in de API is in een "ISO 8601" formaat dat begint met het jaar, gevolgd door de maand, de dag, het uur, de minuten, seconden en milliseconden. Hiermee kan ik heel precies aangeven wanneer wat gebeurt.
+
+## Peerfeedback 
+De peerfeedback heeft mij wat nieuwe inzichten gegeven: dat de stippen niet goed genoeg opvallen, een goed font maar gebruik hem wel consistent over de gehele visualisatie, 
