@@ -5,4 +5,4 @@ De adapter zorgt ervoor dat SvelteKit de benodigde uitvoer genereert in een form
 Verder is het koppelen van Github met Vercel is gelukt en kan ik zelfstandig updaten wanneer nodig.
 
 ## Verder in de week
-Vandaag ben ik vooral bezig geweest met het goed werkend krijgen, van mijn kleuren van de stippen die de status tonen.
+Vandaag ben ik vooral bezig geweest met het goed werkend krijgen, van mijn kleuren van de stippen die de status tonen. Dit blijkt toch wel ingewikkeld te zijn.
