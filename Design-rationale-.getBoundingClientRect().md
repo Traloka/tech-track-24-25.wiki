@@ -77,7 +77,7 @@ De methode Element.getBoundingClientRect() geeft een DOMRect-object dat informat
 
 Dit is hoe ik .getBoundingClientRect() heb toegepast. 
 
-$: if (showTooltipFlag && tooltipData) {
+> $: if (showTooltipFlag && tooltipData) {
 const tooltipElement = document.querySelector(".tooltip"); // Zoek de weergegeven tooltip op de pagina, zodat we de grootte en positie ervan kunnen achterhalen
 let tooltipRect;
 if (tooltipElement) {
