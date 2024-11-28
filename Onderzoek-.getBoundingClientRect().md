@@ -30,6 +30,8 @@ verplaatst hij de tooltip naar rechts. Hetzelfde heb ik toegepast voor de y as.
   return { x, y };
 }
 
+***
+
 En ja het werkt wel alleen niet helemaal. Aangezien ik data van een API gebruik is deze dynamisch (dynamisch een belangrijk woord). Ik heb iets nodig dat het positioneren van de tooltip kan bepalen met veranderende data erin? Waar ga je dan naar op zoek? 
 
 Een dynamisch element wat zoek ik op in Google: "variable positioning elements javascript" want dynamisch was iets waar ik nog niet op gekomen. Het eerste wat ik vond was: https://developer.mozilla.org/en-US/docs/Web/API/Document/elementsFromPoint
