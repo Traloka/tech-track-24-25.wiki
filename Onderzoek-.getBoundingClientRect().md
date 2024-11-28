@@ -58,4 +58,4 @@ Dat is wat ik ongeveer nodig heb? Ik wist nog niet of .getBoundingClientRect() d
 Met gevonden link: https://developer.mozilla.org/en-US/docs/Web/API/Element/getBoundingClientRect
 
 De methode Element.getBoundingClientRect() geeft een DOMRect-object dat informatie geeft over de grootte van een element en de positie ervan ten opzichte van de viewport. 
-.getBoundingClientRect() kan ik beter zien die dynamische date verwerkt en als een een dynamisch element op zich zelf. 
+.getBoundingClientRect() kan ik beter zien als in een element die dynamische data verwerkt. In mijn geval haaalt hij dynamisch de grootte en positie van de tooltip op, dat nodig is voor het aanpassen van de positie vooral wanneer de inhoud verandert.
