@@ -32,8 +32,22 @@ verplaatst hij de tooltip naar rechts. Hetzelfde heb ik toegepast voor de y as.
 
 ***
 
-En ja het werkt wel alleen niet helemaal. Aangezien ik data van een API gebruik is deze dynamisch (dynamisch een belangrijk woord). Ik heb iets nodig dat het positioneren van de tooltip kan bepalen met veranderende data erin? Waar ga je dan naar op zoek? 
+En ja het werkt wel alleen niet helemaal. Aangezien ik data van een API gebruik is deze data dynamisch (dynamisch een belangrijk woord). Ik heb iets nodig dat het positioneren van de tooltip kan bepalen afhankelijk van de positie en de veranderende data erin? Wat heb ik hiervoor nodig?
 
-Een dynamisch element wat zoek ik op in Google: "variable positioning elements javascript" want dynamisch was iets waar ik nog niet op gekomen. Het eerste wat ik vond was: https://developer.mozilla.org/en-US/docs/Web/API/Document/elementsFromPoint
+Een dynamisch element, wat zoek ik op in Google: "variable positioning elements javascript" want dynamisch was iets waar ik nog niet op gekomen. Het eerste wat ik vond was al 13 jaar oud dat wordt hem niet, het tweede was: 
+https://developer.mozilla.org/en-US/docs/Web/API/Document/elementsFromPoint
 
-Wat het doet hij geeft een array van alle elementen op de opgegeven coördinaten (ten opzichte van de viewport). Gaat de goede kanten op maar is het niet. Ik heb iets nodig dat de grootte van een element en de positie ervan ten opzichte van de viewport kan geven.
+elementsFromPoint() Wat het doet hij geeft een array van alle elementen op de opgegeven coördinaten (ten opzichte van de viewport). Heb ik zelf niet zoveel aan. Ik heb iets nodig dat de grootte van een element en de positie ervan ten opzichte van de viewport kan geven.
+
+Een veranderend element, een dynamisch element! Ik ga opzoek naar dynamische elementen: "dynamic positioning elements javascript"
+Ik kom op: https://stackoverflow.com/questions/32516488/set-position-of-div-dynamically
+Dit heeft te maken met positie verandering afhankelijk van de resultaten. Dit was al iets dat met getBoundingClientRect() werd opgelost al was dit nog niet duidelijk genoeg voor mij.  
+Daarna dacht ik, ik doe veelte moeilijk zoek gewoon op: "tooltip goes off screen".
+
+Hier kwam ik op: https://stackoverflow.com/questions/50970336/prevent-css-tooltip-from-going-out-of-page-window
+
+Hier kwam ik weer getBoundingClientRect() tegen al dan wel met uitleg:
+
+Use the .getBoundingClientRect() method to easily get the position and size of the tooltip,
+
+Volgende zoekopdracht werd: "size of element and position relative to the viewport element javascript"
