@@ -75,10 +75,10 @@ De methode Element.getBoundingClientRect() geeft een DOMRect-object dat informat
 
 ***
 
-Dit is hoe ik .getBoundingClientRect() heb toegepast (dit sluit direct aan op de code van eerder met x en y as):
+Dit is hoe ik .getBoundingClientRect() heb toegepast (dit sluit direct aan op de code van eerder met de x en y as):
 
 * $: if (showTooltipFlag && tooltipData) {
-* const tooltipElement = document.querySelector(".tooltip"); // Zoek de weergegeven tooltip op de pagina, zodat we de grootte en positie ervan * kunnen achterhalen
+* const tooltipElement = document.querySelector(".tooltip"); 
 * let tooltipRect;
 * if (tooltipElement) {
 * tooltipRect = tooltipElement.getBoundingClientRect();
@@ -95,31 +95,24 @@ Dit is hoe ik .getBoundingClientRect() heb toegepast (dit sluit direct aan op de
 * tooltipHeight
 * );
 
-* const tooltipWidth = tooltipRect.width;
-* const tooltipHeight = tooltipRect.height;
+Dit is wat er in de bovenstaande code gebeurt.
 
-* adjustedTooltipPosition = adjustTooltipPosition(
-* tooltipPosition.x,
-* tooltipPosition.y,
-* tooltipWidth,
-* tooltipHeight
-* );
+$: if (showTooltipFlag && tooltipData) { 
+$ duidt reactieve aan, deze code in dit blok wordt dus automatisch opnieuw uitgevoerd wanneer de reactieve variabelen als 
+showTooltipFlag of tooltipData veranderen.
 
+const tooltipElement = document.querySelector(".tooltip");
+Zoekt de tooltip op de pagina, zodat we de grootte en positie ervan kunnen achterhalen.
 
-$: 
-duidt reactieve aan, deze code in dit blok wordt dus automatisch opnieuw uitgevoerd wanneer de reactieve variabelen (in dit geval 
-showTooltipFlag of tooltipData) veranderen.
-
-&&:
-Is als letterlijk en en in dit geval dus: if (showTooltipFlag en en tooltipData) waar zijn.
-
-tooltipElement.getBoundingClientRect():
-Retourneert een object met informatie over de afmetingen van het element en de positie ten opzichte van het venster. 
+* if (tooltipElement) {
+ * tooltipRect = tooltipElement.getBoundingClientRect();
+Geeft informatie over de afmetingen van het element en de positie ten opzichte van de viewport. 
 Dit zorgt ervoor dat de grootte van de tooltip dynamisch en nauwkeurig wordt berekend, zelfs als de inhoud erin verandert 
 (bijvoorbeeld langere tekst).
-Gebruikte video: https://www.youtube.com/watch?v=MjDOZmfsKvs&ab_channel=AndreasWik 
 
-De grootte (tooltipRect.width en tooltipRect.height) wordt doorgegeven aan de functie AdjustTooltipPosition.
+* const tooltipWidth = tooltipRect.width;
+* const tooltipHeight = tooltipRect.height;
+wordt doorgegeven aan de functie AdjustTooltipPosition.
 AdjustTooltipPosition zorgt ervoor dat de tooltip binnen het zichtbare venster blijft.
 Elke keer dat showTooltipFlag of tooltipData verandert, wordt dit blok opnieuw uitgevoerd, waarbij de afmetingen en positie van de tooltip 
 dynamisch opnieuw worden berekend. Dat dan weer zorgt dat de tooltip altijd volledig zichtbaar is.
