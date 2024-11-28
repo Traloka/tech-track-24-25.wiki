@@ -101,6 +101,9 @@ $: if (showTooltipFlag && tooltipData) {
 $ duidt reactieve aan, deze code in dit blok wordt dus automatisch opnieuw uitgevoerd wanneer de reactieve variabelen als 
 showTooltipFlag of tooltipData veranderen.
 
+$: if (showTooltipFlag && tooltipData) {
+$ duidt reactief aan, deze code in dit blok wordt dust automatisch opnieuw uitgevoerd wanneer de reactieve variabelen namelijk showTooltipFlag of tooltipData veranderen.
+
 const tooltipElement = document.querySelector(".tooltip");
 Zoekt de tooltip op de pagina, zodat we de grootte en positie ervan kunnen achterhalen.
 
