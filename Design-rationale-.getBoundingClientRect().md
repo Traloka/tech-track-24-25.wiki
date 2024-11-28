@@ -117,8 +117,6 @@ AdjustTooltipPosition zorgt ervoor dat de tooltip binnen de viewport blijft.
 Elke keer dat showTooltipFlag of tooltipData verandert, wordt dit opnieuw uitgevoerd, waarbij de afmetingen en positie van de tooltip 
 opnieuw worden berekend. Dat dan weer zorgt dat de tooltip altijd volledig zichtbaar is.
 
-tooltipRect staan afmetingen en positie van het tooltip-element in methode getBoundingClientRect() tooltip-element bevat.
-tooltipWidth: De breedte van de tooltip in pixels.
-tooltipHeight: De hoogte van de tooltip in pixels.
+tooltipRect staan afmetingen en positie van het tooltip-element in. Met deze afmetingen word er bepaalt of de tooltip binnen de viewport van de browser past. Past het, niks aan de hand past het niet dan wordt de tooltip verplaatst door de code van eerder over x en y as toe te passen.
 
 En dat is het hele verhaal zo punctueel als ik het maar kan bedenken.
