@@ -3,7 +3,7 @@ Tijdens het maken van de "Rocket Launch Map" liep ik tegen een probleem aan, ok√
 
 ***
 
-Deze functie zorgt ervoor dat de tooltip binnen de zichtbare grenzen van het browservenster wordt weergegeven.
+Deze functie zorgt ervoor dat de tooltip binnen de zichtbare grenzen van het browservenster wordt weergegeven (ik heb het als een lijst gemaakt in GitHub anders staat alles aan elkaar):
 
 * function adjustTooltipPosition(x, y, tooltipWidth, tooltipHeight) {
 * const windowWidth = window.innerWidth;
@@ -75,7 +75,7 @@ De methode Element.getBoundingClientRect() geeft een DOMRect-object dat informat
 
 ***
 
-Dit is hoe ik .getBoundingClientRect() heb toegepast (heb het als een lijst gemaakt in GitHub anders anders staat alles aan elkaar):
+Dit is hoe ik .getBoundingClientRect() heb toegepast (dit sluit direct aan op de code van eerder met x en y as):
 
 * $: if (showTooltipFlag && tooltipData) {
 * const tooltipElement = document.querySelector(".tooltip"); // Zoek de weergegeven tooltip op de pagina, zodat we de grootte en positie ervan * kunnen achterhalen
