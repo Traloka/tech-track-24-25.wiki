@@ -60,7 +60,7 @@ Met gevonden link: https://developer.mozilla.org/en-US/docs/Web/API/Element/getB
 De methode Element.getBoundingClientRect() geeft een DOMRect-object dat informatie geeft over de grootte van een element en de positie ervan ten opzichte van de viewport. 
 .getBoundingClientRect() kan ik beter zien als in een element die dynamische data verwerkt. In mijn geval haalt hij dynamische grootte en positie van de tooltip op. 
 
-.getBoundingClientRect() acht eigenschappen: links, boven, rechts, onder, x, y, breedte, hoogte.
+.getBoundingClientRect() geeft acht eigenschappen: links, boven, rechts, onder, x, y, breedte, hoogte.
 
 {
   x: <distance from viewport's left edge>,
@@ -73,11 +73,9 @@ De methode Element.getBoundingClientRect() geeft een DOMRect-object dat informat
   right: <distance from right edge of viewport>
 }
 
-Dat nodig is voor het aanpassen van de positie.
-
 ***
 
-Dit is hoe ik .getBoundingClientRect() hebt toegepast. 
+Dit is hoe ik .getBoundingClientRect() heb toegepast. 
 
 $: if (showTooltipFlag && tooltipData) {
 const tooltipElement = document.querySelector(".tooltip"); // Zoek de weergegeven tooltip op de pagina, zodat we de grootte en positie ervan kunnen achterhalen
