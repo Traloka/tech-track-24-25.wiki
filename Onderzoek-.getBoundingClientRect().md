@@ -41,13 +41,18 @@ elementsFromPoint() Wat het doet hij geeft een array van alle elementen op de op
 
 Een veranderend element, een dynamisch element! Ik ga opzoek naar dynamische elementen: "dynamic positioning elements javascript"
 Ik kom op: https://stackoverflow.com/questions/32516488/set-position-of-div-dynamically
-Dit heeft te maken met positie verandering afhankelijk van de resultaten. Dit was al iets dat met getBoundingClientRect() werd opgelost al was dit nog niet duidelijk genoeg voor mij.  
+Dit heeft te maken met positie verandering afhankelijk van de resultaten. Dit was al iets dat met getBoundingClientRect() werd opgelost al was het nog niet duidelijk voor mij hoe dit werd toegepast in de code.
 Daarna dacht ik, ik doe veelte moeilijk zoek gewoon op: "tooltip goes off screen".
 
-Hier kwam ik op: https://stackoverflow.com/questions/50970336/prevent-css-tooltip-from-going-out-of-page-window
+waar ik vervolgens dit vond: https://stackoverflow.com/questions/50970336/prevent-css-tooltip-from-going-out-of-page-window
 
-Hier kwam ik weer getBoundingClientRect() tegen al dan wel met uitleg:
+Ook hier werd getBoundingClientRect() gebruikt om het probleem op te lossen, nu dacht ik dit is iets dat ik waarschijnlijk ga gebruiken.
+Hier zat wel een stukje uitleg bij:
 
-Use the .getBoundingClientRect() method to easily get the position and size of the tooltip,
+Gebruik de methode .getBoundingClientRect() om de positie en grootte van de tooltip te bepalen. 
 
-Volgende zoekopdracht werd: "size of element and position relative to the viewport element javascript"
+Dat is wat ik ongeveer nodig heb? Ik wist nog niet of .getBoundingClientRect() dynamisch is dus zocht ik op: "getBoundingClientRect()"
+
+Met gevonden link: https://developer.mozilla.org/en-US/docs/Web/API/Element/getBoundingClientRect
+
+De methode Element.getBoundingClientRect() geeft een DOMRect-object dat informatie geeft over de grootte van een element en de positie ervan ten opzichte van de viewport. .getBoundingClientRect() kan ik beter zien die dynamische date verwerkt en als een een dynamisch element op zich zelf. 
