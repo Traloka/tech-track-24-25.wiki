@@ -9,8 +9,6 @@ function adjustTooltipPosition(x, y, tooltipWidth, tooltipHeight) {
 const windowWidth = window.innerWidth;
 const windowHeight = window.innerHeight;
 
-***
-
 Controleert of de tooltip buiten de rechterrand van de viewport valt, als dat zo is wordt hij naar links verplaatst. 
 En er word gekeken of de tooltip van de linkerrand van de viewport valt als dat zo is, 
 verplaatst hij de tooltip naar rechts. Hetzelfde heb ik toegepast voor de y as.
