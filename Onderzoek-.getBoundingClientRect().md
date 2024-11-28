@@ -53,7 +53,7 @@ Hier zat wel een stukje uitleg bij:
 
 Gebruik de methode .getBoundingClientRect() om de positie en grootte van de tooltip te bepalen. 
 
-Dat is wat ik ongeveer nodig heb? Ik wist nog niet of .getBoundingClientRect() dynamisch is dus zocht ik op: "getBoundingClientRect()"
+Dat is wat ik ongeveer nodig heb? Ik wist nog niet of .getBoundingClientRect() dynamisch en ging ik verder met: "getBoundingClientRect()"
 
 Met gevonden link: https://developer.mozilla.org/en-US/docs/Web/API/Element/getBoundingClientRect
 
