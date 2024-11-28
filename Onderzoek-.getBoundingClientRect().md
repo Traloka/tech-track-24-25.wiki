@@ -46,7 +46,7 @@ Ik kom op: https://stackoverflow.com/questions/32516488/set-position-of-div-dyna
 Dit heeft te maken met positie verandering afhankelijk van de resultaten. Dit was al iets dat met getBoundingClientRect() werd opgelost al was het nog niet duidelijk voor mij hoe dit werd toegepast in de code.
 Daarna dacht ik, ik doe veelte moeilijk zoek gewoon op: "tooltip goes off screen".
 
-waar ik vervolgens dit vond: https://stackoverflow.com/questions/50970336/prevent-css-tooltip-from-going-out-of-page-window
+Waar ik vervolgens dit vond: https://stackoverflow.com/questions/50970336/prevent-css-tooltip-from-going-out-of-page-window
 
 Ook hier werd getBoundingClientRect() gebruikt om het probleem op te lossen, nu dacht ik dit is iets dat ik waarschijnlijk ga gebruiken.
 Hier zat wel een stukje uitleg bij:
