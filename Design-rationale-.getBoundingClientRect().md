@@ -95,7 +95,16 @@ Dit is hoe ik .getBoundingClientRect() heb toegepast (heb het als een lijst gema
 * tooltipHeight
 * );
 
-Wat gebeurt er in de bovenstaande code:
+* const tooltipWidth = tooltipRect.width;
+* const tooltipHeight = tooltipRect.height;
+
+* adjustedTooltipPosition = adjustTooltipPosition(
+* tooltipPosition.x,
+* tooltipPosition.y,
+* tooltipWidth,
+* tooltipHeight
+* );
+
 
 $: 
 duidt reactieve aan, deze code in dit blok wordt dus automatisch opnieuw uitgevoerd wanneer de reactieve variabelen (in dit geval 
