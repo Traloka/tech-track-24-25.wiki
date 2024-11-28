@@ -58,4 +58,31 @@ Dat is wat ik ongeveer nodig heb? Ik wist nog niet of .getBoundingClientRect() d
 Met gevonden link: https://developer.mozilla.org/en-US/docs/Web/API/Element/getBoundingClientRect
 
 De methode Element.getBoundingClientRect() geeft een DOMRect-object dat informatie geeft over de grootte van een element en de positie ervan ten opzichte van de viewport. 
-.getBoundingClientRect() kan ik beter zien als in een element die dynamische data verwerkt. In mijn geval haaalt hij dynamisch de grootte en positie van de tooltip op, dat nodig is voor het aanpassen van de positie vooral wanneer de inhoud verandert.
+.getBoundingClientRect() kan ik beter zien als in een element die dynamische data verwerkt. In mijn geval haalt hij dynamische grootte en positie van de tooltip op. 
+
+.getBoundingClientRect() acht eigenschappen: links, boven, rechts, onder, x, y, breedte, hoogte.
+
+{
+  x: <distance from viewport's left edge>,
+  y: <distance from viewport's top edge>,
+  width: <element's width>,
+  height: <element's height>,
+  top: <distance from top edge of viewport>,
+  bottom: <distance from bottom edge of viewport>,
+  left: <distance from left edge of viewport>,
+  right: <distance from right edge of viewport>
+}
+
+Dat nodig is voor het aanpassen van de positie.
+
+***
+
+Dit is hoe ik .getBoundingClientRect() hebt toegepast. 
+
+$: if (showTooltipFlag && tooltipData) {
+const tooltipElement = document.querySelector(".tooltip"); // Zoek de weergegeven tooltip op de pagina, zodat we de grootte en positie ervan kunnen achterhalen
+let tooltipRect;
+if (tooltipElement) {
+  tooltipRect = tooltipElement.getBoundingClientRect();
+} else {
+  tooltipRect = { width: 300, height: 100 };  
