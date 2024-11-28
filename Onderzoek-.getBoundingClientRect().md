@@ -1,1 +1,1 @@
-## .getBoundingClientRect() wat is het, wat doet het en hoe ben ik erop gekomen.
+## Wat is het, wat doet het en hoe ben ik erop gekomen.
