@@ -39,6 +39,8 @@ https://developer.mozilla.org/en-US/docs/Web/API/Document/elementsFromPoint
 
 elementsFromPoint() Wat het doet hij geeft een array van alle elementen op de opgegeven coördinaten (ten opzichte van de viewport). Heb ik zelf niet zoveel aan. Ik heb iets nodig dat de grootte van een element en de positie ervan ten opzichte van de viewport kan geven.
 
+***
+
 Een veranderend element, een dynamisch element! Ik ga opzoek naar dynamische elementen: "dynamic positioning elements javascript"
 Ik kom op: https://stackoverflow.com/questions/32516488/set-position-of-div-dynamically
 Dit heeft te maken met positie verandering afhankelijk van de resultaten. Dit was al iets dat met getBoundingClientRect() werd opgelost al was het nog niet duidelijk voor mij hoe dit werd toegepast in de code.
