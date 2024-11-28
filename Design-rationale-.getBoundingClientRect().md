@@ -5,9 +5,9 @@ Tijdens het maken van de "Rocket Launch Map" liep ik tegen een probleem aan, ok√
 
 Deze functie zorgt ervoor dat de tooltip binnen de zichtbare grenzen van het browservenster wordt weergegeven (ik heb het als een lijst gemaakt in GitHub anders staat alles aan elkaar):
 
-`function adjustTooltipPosition(x, y, tooltipWidth, tooltipHeight) {`
-`const windowWidth = window.innerWidth;`
-`const windowHeight = window.innerHeight;`
+* function adjustTooltipPosition(x, y, tooltipWidth, tooltipHeight) {
+* const windowWidth = window.innerWidth;
+* const windowHeight = window.innerHeight;
 
 Controleert of de tooltip buiten de rechterrand van de viewport valt, als dat zo is wordt hij naar links verplaatst. 
 En er word gekeken of de tooltip van de linkerrand van de viewport valt als dat zo is, 
