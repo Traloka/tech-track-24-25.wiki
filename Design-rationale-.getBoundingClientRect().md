@@ -1,13 +1,13 @@
-## Wat is het, wat doet het en hoe ben ik erop gekomen.
+``## Wat is het, wat doet het en hoe ben ik erop gekomen.
 Tijdens het maken van de "Rocket Launch Map" liep ik tegen een probleem aan, oké ik liep tegen meerdere problemen aan. Al gaan we hier wat dieper op in. Het probleem was dat wanneer er bijvoorbeeld een lancering in Nieuw-Zeeland is de tooltip buiten de viewport valt, aangezien deze rechts van de muis wordt getoond. In eerste instantie niet zo leek het wel goed te doen en kwam ik met het volgende:
 
 ***
 
 Deze functie zorgt ervoor dat de tooltip binnen de zichtbare grenzen van het browservenster wordt weergegeven (ik heb het als een lijst gemaakt in GitHub anders staat alles aan elkaar):
 
-* function adjustTooltipPosition(x, y, tooltipWidth, tooltipHeight) {
-* const windowWidth = window.innerWidth;
-* const windowHeight = window.innerHeight;
+* `function adjustTooltipPosition(x, y, tooltipWidth, tooltipHeight) {`
+`* const windowWidth = window.innerWidth;`
+`* const windowHeight = window.innerHeight;`
 
 Controleert of de tooltip buiten de rechterrand van de viewport valt, als dat zo is wordt hij naar links verplaatst. 
 En er word gekeken of de tooltip van de linkerrand van de viewport valt als dat zo is, 
