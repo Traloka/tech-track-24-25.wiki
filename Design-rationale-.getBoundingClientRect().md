@@ -13,22 +13,22 @@ Controleert of de tooltip buiten de rechterrand van de viewport valt, als dat zo
 En er word gekeken of de tooltip van de linkerrand van de viewport valt als dat zo is, 
 verplaatst hij de tooltip naar rechts. Hetzelfde heb ik toegepast voor de y as.
 
-  if (x + tooltipWidth > windowWidth) {
-  x = windowWidth - tooltipWidth - 10; 
-  }
-  if (x < 0) {
-  x = 10; 
-  }
+ *  if (x + tooltipWidth > windowWidth) {
+ *  x = windowWidth - tooltipWidth - 10; 
+ *   }
+ * if (x < 0) {
+ *  x = 10; 
+ * }
 
-  if (y + tooltipHeight > windowHeight) {
-  y = windowHeight - tooltipHeight - 10; 
-  }
-  if (y < 0) {
-  y = 10; 
-  }
+ * if (y + tooltipHeight > windowHeight) {
+ * y = windowHeight - tooltipHeight - 10; 
+ * }
+ * if (y < 0) {
+ * y = 10; 
+ * }
 
-  return { x, y };
-}
+ * return { x, y };
+ * }
 
 ***
 
@@ -85,6 +85,15 @@ Dit is hoe ik .getBoundingClientRect() heb toegepast (heb het als een lijst gema
 * } else {
 * tooltipRect = { width: 300, height: 100 };  
 
+* const tooltipWidth = tooltipRect.width;
+* const tooltipHeight = tooltipRect.height;
+
+* adjustedTooltipPosition = adjustTooltipPosition(
+* tooltipPosition.x,
+* tooltipPosition.y,
+* tooltipWidth,
+* tooltipHeight
+* );
 
 Wat gebeurt er in de bovenstaande code:
 
@@ -106,3 +115,6 @@ AdjustTooltipPosition zorgt ervoor dat de tooltip binnen het zichtbare venster b
 Elke keer dat showTooltipFlag of tooltipData verandert, wordt dit blok opnieuw uitgevoerd, waarbij de afmetingen en positie van de tooltip 
 dynamisch opnieuw worden berekend. Dat dan weer zorgt dat de tooltip altijd volledig zichtbaar is.
 
+tooltipRect is een object dat wordt geretourneerd door de methode getBoundingClientRect() en dat de afmetingen en positie van het tooltip-element bevat.
+tooltipWidth: De breedte van de tooltip in pixels.
+tooltipHeight: De hoogte van de tooltip in pixels.
