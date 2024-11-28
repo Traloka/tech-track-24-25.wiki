@@ -63,15 +63,15 @@ De methode Element.getBoundingClientRect() geeft een DOMRect-object dat informat
 .getBoundingClientRect() geeft acht eigenschappen: links, boven, rechts, onder, x, y, breedte, hoogte.
 
 * {
-  x: <distance from viewport's left edge>,
-  y: <distance from viewport's top edge>,
-  width: <element's width>,
-  height: <element's height>,
-  top: <distance from top edge of viewport>,
-  bottom: <distance from bottom edge of viewport>,
-  left: <distance from left edge of viewport>,
-  right: <distance from right edge of viewport>
-}
+* x: <distance from viewport's left edge>,
+*  y: <distance from viewport's top edge>,
+* width: <element's width>,
+* height: <element's height>,
+* top: <distance from top edge of viewport>,
+* bottom: <distance from bottom edge of viewport>,
+* left: <distance from left edge of viewport>,
+* right: <distance from right edge of viewport>
+* }
 
 ***
 
