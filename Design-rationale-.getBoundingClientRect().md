@@ -107,16 +107,18 @@ Zoekt de tooltip op de pagina, zodat we de grootte en positie ervan kunnen achte
 * if (tooltipElement) {
  * tooltipRect = tooltipElement.getBoundingClientRect();
 Geeft informatie over de afmetingen van het element en de positie ten opzichte van de viewport. 
-Dit zorgt ervoor dat de grootte van de tooltip dynamisch en nauwkeurig wordt berekend, zelfs als de inhoud erin verandert 
+Dit zorgt ervoor dat de grootte van de tooltip dynamisch wordt berekend, zelfs als de inhoud erin verandert 
 (bijvoorbeeld langere tekst).
 
 * const tooltipWidth = tooltipRect.width;
 * const tooltipHeight = tooltipRect.height;
 wordt doorgegeven aan de functie AdjustTooltipPosition.
-AdjustTooltipPosition zorgt ervoor dat de tooltip binnen het zichtbare venster blijft.
-Elke keer dat showTooltipFlag of tooltipData verandert, wordt dit blok opnieuw uitgevoerd, waarbij de afmetingen en positie van de tooltip 
-dynamisch opnieuw worden berekend. Dat dan weer zorgt dat de tooltip altijd volledig zichtbaar is.
+AdjustTooltipPosition zorgt ervoor dat de tooltip binnen de viewport blijft.
+Elke keer dat showTooltipFlag of tooltipData verandert, wordt dit opnieuw uitgevoerd, waarbij de afmetingen en positie van de tooltip 
+opnieuw worden berekend. Dat dan weer zorgt dat de tooltip altijd volledig zichtbaar is.
 
-tooltipRect is een object dat wordt geretourneerd door de methode getBoundingClientRect() en dat de afmetingen en positie van het tooltip-element bevat.
+tooltipRect staan afmetingen en positie van het tooltip-element in methode getBoundingClientRect() tooltip-element bevat.
 tooltipWidth: De breedte van de tooltip in pixels.
 tooltipHeight: De hoogte van de tooltip in pixels.
+
+En dat is het hele verhaal zo punctueel als ik het maar kan bedenken.
