@@ -1,7 +1,7 @@
 Wat heb ik gedaan om mijn cijfer omhoog te krikken?
 
-1: lanceer variabelen
-2: Popup
+1. lanceer variabelen
+2. Popup
 
 Ten eerste heb ik heb meer status variabelen toegevoegd namelijk: 
 To Be Confirmed, On hold, en Launch failed naast de al bestaande Go for launch, To Be Determined, Launch successful. Hierdoor ontstond er wel een probleem, dat de legenda te groot werd en teveel van de kaart niet meer zichtbaar was. 
